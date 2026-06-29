@@ -13,17 +13,24 @@ TO-Do
 
 A menu to allow the user to select a function and interact with the database. 
 
-<img width="1926" height="717" alt="Demadistricts" src="https://github.com/user-attachments/assets/4b9b7ecc-31af-4563-9af5-6e7402e5d47e" />
+<img width="1950" height="661" alt="VinyldatabaseMenu" src="https://github.com/user-attachments/assets/4c9a20c2-1d0e-44ab-a209-d314252912be" />
 
 
 Looping validation to make the sure the database can't break if the user mis-inputs for example a letter instead of a number.
 
 
-<img width="1923" height="709" alt="Loopingvalidation" src="https://github.com/user-attachments/assets/40850fdc-4441-484d-b632-e70a5d6c78dd" />
+<img width="911" height="1061" alt="VinyldatabaseLoopingValidation" src="https://github.com/user-attachments/assets/27c21884-9b57-4db7-8109-8b3e7173508e" />
+
 
 * File Handling
 
+<img width="2014" height="569" alt="VinyldatabaseFileHandling" src="https://github.com/user-attachments/assets/27426fc2-583a-4a77-91f4-2b3c742829aa" />
+
+
 * Search Functionality
+
+<img width="891" height="731" alt="VinlydatabaseSearchFunction" src="https://github.com/user-attachments/assets/b98936e2-99d1-4a00-a12d-46d18e6d9265" />
+
 
 Written as a Jupyter/Colab notebook.
 
