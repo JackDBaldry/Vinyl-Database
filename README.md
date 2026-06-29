@@ -1,5 +1,7 @@
 # Vinyl Records Database
-Edexcel iGCSE coursework vinyl database in Python
+Edexcel iGCSE coursework vinyl database in Python.
+
+TO DO - extend explanation of project.
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/JackDBaldry/Vinyl-Database/blob/main/code/VinylDatabase.ipynb)
 
