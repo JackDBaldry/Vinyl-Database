@@ -1,4 +1,4 @@
-﻿Vinyldatabase Pseudocode
+﻿Vinyl Database Pseudocode
 //DECLARATIONS
 RECORD Album
     title : STRING
