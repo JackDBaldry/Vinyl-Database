@@ -21,6 +21,8 @@ Looping validation to make the sure the database can't break if the user mis-inp
 
 * File Handling
 
+* Search Functionality
+
 Written as a Jupyter/Colab notebook.
 
 ## Code
