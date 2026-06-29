@@ -33,7 +33,7 @@ Written as a Jupyter/Colab notebook.
 
 [code/VinylDatabase.py](code/VinylDatabase.py) – Plain Python script
 
-[code/VinylDatabase_TestingSuite.py](code/VinylDatabase_TestingSuite.py) – Plain Python script of automated tests for each story ending
+[code/VinylDatabase_TestingSuite.py](code/VinylDatabase_TestingSuite.py) – Plain Python script of automated tests
 
 ## How to Open
 
