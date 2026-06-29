@@ -69,3 +69,9 @@ This project is licensed under the Apache License 2.0 – see the [LICENSE](LICE
 ## Challenges
 
 TO DO
+
+
+* File handling
+* Search functionality
+* First drafts done under exams conditions
+* First solo coding project
