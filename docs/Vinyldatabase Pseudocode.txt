@@ -1,0 +1,147 @@
+﻿Vinyldatabase Pseudocode
+//DECLARATIONS
+RECORD Album
+    title : STRING
+    artist : STRING
+    year : INTEGER
+    genre : STRING
+END RECORD
+
+
+DECLARE albums : ARRAY[1:100] OF Album
+DECLARE count : INTEGER
+DECLARE i : INTEGER
+DECLARE searchTitle : STRING
+DECLARE found : BOOLEAN
+DECLARE validOptions : LIST
+DECLARE fileLine : STRING
+DECLARE parts : ARRAY[1:4] OF STRING
+DECLARE validYear : BOOLEAN
+DECLARE empty : STRING
+DECLARE userChoice : STRING
+DECLARE lineBack : STRING
+DECLARE yearText : STRING
+
+
+SET i To 0
+SET count TO 0
+SET empty TO “”
+SET validOptions TO “1”, “2”, “3”
+//LOAD FROM FILE NEARLY
+
+
+IF FILE albumData.txt EXISTS THEN
+
+
+    OPEN FILE albumData.txt FOR READ
+
+
+    WHILE NOT END OF (albumData.txt)
+
+
+        READ albumData.txt fileLine
+
+
+        IF fileLine = empty THEN
+            skipLine
+            ELSE:
+                IF count >= 100 THEN
+                    CLOSE FILE albumData.txt
+                 ELSE:
+                    SPLIT fileLine BY “,” INTO parts
+                    // Skip lines that don't have exactly 4 parts 
+                    IF LENGTH(parts) <> 4 THEN
+                        skipLine
+                        ELSE
+                            IF NOT IS_INTEGER(parts[3]) THEN
+                                skipLine
+                           ELSE
+                            SET albums[count].title  TO  parts[1] 
+                            SET albums[count].artist TO parts[2]
+                            SET albums[count].year TO parts[3]
+                            SET albums[count].genre TO parts [4]
+                            SET count TO count + 1
+                         END IF
+                     END IF
+                END IF
+      END WHILE
+
+
+      CLOSE FILE albumData.txt  
+
+
+END IF 
+//MENU LOOP
+REPEAT UNTIL userChoice is “3”
+SEND “Would you like to (1) add an album, (2) search for an album or (3) quit: “ TO DISPLAY
+RECEIVE userChoice FROM KEYBOARD
+IF userChoice = “1” THEN
+    IF count < 100 THEN
+        //Call to add album function
+ELSE IF userChoice = “2” THEN
+        //Call to search album function
+ELSE IF userChoice = "3" THEN
+     SEND "Goodbye" TO DISPLAY
+ELSE:
+    SEND “That was an invalid input, try again“ TO DISPLAY
+END IF
+UNTIL userChoice = "3”
+//ADD ALBUM 
+IF count = 100 THEN
+    SEND “Sorry, this option is unavailable as your array is full” TO DISPLAY
+ELSE:  
+    
+    SEND "Enter album title:" TO DISPLAY
+    RECEIVE albums[count + 1].title FROM (STRING) KEYBOARD TO LOWER
+ 
+    SEND "Enter artist name:" TO DISPLAY
+    RECEIVE albums[count + 1].artist FROM (STRING) KEYBOARD
+
+
+SET validYear TO FALSE
+WHILE validYear = FALSE
+       SEND "Enter year of release:" TO DISPLAY
+       RECEIVE yearText FROM (STRING)KEYBOARD
+        IF IS_INTEGER(yearText) THEN
+                    SET albums[count + 1].year TO INTEGER(yearText)
+                     SET validYear TO TRUE
+        ELSE 
+            SEND “Invalid text for year” TO DISPLAY
+         END IF 
+    END WHILE 
+     SEND "Enter genre:" TO DISPLAY
+      RECEIVE albums[count + 1].genre FROM (STRING) KEYBOARD
+
+
+    SET lineBack TO albums[count + 1].title + "," + albums[count + 1].artist + "," + STRING(albums[count + 1].year) + "," + albums[count +1].genre
+        
+SET count TO count + 1
+
+
+        OPEN FILE albumData.txt FOR APPEND
+        WRITE albumData.txt lineBack  
+
+
+CLOSE FILE albumData.txt 
+        SEND “The album has been added” TO DISPLAY
+END IF 
+//SEARCH
+SEND "Enter album title to search for:" TO DISPLAY
+RECEIVE searchTitle FROM (STRING) KEYBOARD TO LOWER
+
+
+SET found TO FALSE
+
+
+FOR i FROM 1 TO count DO
+IF LOWER(albums[i].title) = searchTitle THEN
+        SEND "Title: " + albums[i].title TO DISPLAY
+        SEND "Artist: " + albums[i].artist TO DISPLAY
+        SEND "Year: " + albums[i].year TO DISPLAY
+        SEND "Genre: " + albums[i].genre TO DISPLAY
+        SET found TO TRUE
+     END IF
+END FOR 
+IF found = FALSE THEN
+        SEND “Sorry we couldn’t find that one in our database.” TO DISPLAY
+END IF
