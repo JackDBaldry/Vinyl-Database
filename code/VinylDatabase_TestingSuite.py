@@ -1,5 +1,3 @@
-#THIS WON'T WORK FROM THIS CELL - IT'S DESIGNED TO BE A .PY FILE
-
 import os
 import unittest
 import tempfile
