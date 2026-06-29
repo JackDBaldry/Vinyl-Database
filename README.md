@@ -57,7 +57,7 @@ To run all automated ending tests: python -m unittest code/VinylDatabase_Testing
 
 **Flowchart**
 
-[docs/VinylDatabaseFlowchart.png](docs/VinylDatabaseFlowchart.png) – Initial Game logic flowchart
+[docs/VinylDatabaseFlowchart.png](docs/VinylDatabaseFlowchart.png) – Logic flowchart
 
 **Screenshots**
 
