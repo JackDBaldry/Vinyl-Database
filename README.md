@@ -22,13 +22,11 @@ Looping validation to make the sure the database can't break if the user mis-inp
 <img width="911" height="648" alt="VinyldatabaseLoopingValidation" src="https://github.com/user-attachments/assets/483435cb-8ef5-444d-932b-6af9c966afad" />
 
 
-
-* File Handling
+File handling allows the user to add and save albums to the database.
 
 <img width="2014" height="569" alt="VinyldatabaseFileHandling" src="https://github.com/user-attachments/assets/27426fc2-583a-4a77-91f4-2b3c742829aa" />
 
-
-* Search Functionality
+Search functionality allows the user to search for previously saved albums.
 
 <img width="891" height="731" alt="VinlydatabaseSearchFunction" src="https://github.com/user-attachments/assets/b98936e2-99d1-4a00-a12d-46d18e6d9265" />
 
