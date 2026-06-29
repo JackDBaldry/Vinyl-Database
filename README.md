@@ -48,7 +48,7 @@ To run all automated ending tests: python -m unittest code/VinylDatabase_Testing
 
 ## Documentation
 
-[docs/VinylDatabasePseudocode.txt](docs/VinylDatabasePseudocode.txt) - Edexcel iGCSE Computer Science standard Pseudocode for the game
+[docs/VinylDatabasePseudocode.txt](docs/VinylDatabasePseudocode.txt) - Edexcel iGCSE Computer Science standard Pseudocode for the database
 
 **Flowchart**
 
