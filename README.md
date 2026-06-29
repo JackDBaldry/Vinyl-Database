@@ -19,6 +19,7 @@ Looping validation to make the sure the database can't break if the user mis-inp
 
 <img width="1923" height="709" alt="Loopingvalidation" src="https://github.com/user-attachments/assets/40850fdc-4441-484d-b632-e70a5d6c78dd" />
 
+* File Handling
 
 Written as a Jupyter/Colab notebook.
 
