@@ -70,8 +70,10 @@ This project is licensed under the Apache License 2.0 – see the [LICENSE](LICE
 
 TO DO
 
-
 * File handling
+  
 * Search functionality
+  
 * First drafts done under exams conditions
-* First solo coding project
+
+* First large solo coding project for first drafts
