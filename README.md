@@ -9,9 +9,9 @@ This project demonstrates key programming concepts such as loops, conditionals, 
 
 ## Features
 
-TO-Do
 
 A menu to allow the user to select a function and interact with the database. 
+
 
 <img width="1950" height="661" alt="VinyldatabaseMenu" src="https://github.com/user-attachments/assets/4c9a20c2-1d0e-44ab-a209-d314252912be" />
 
@@ -24,9 +24,12 @@ Looping validation to make the sure the database can't break if the user mis-inp
 
 File handling allows the user to add and save albums to the database.
 
+
 <img width="2014" height="569" alt="VinyldatabaseFileHandling" src="https://github.com/user-attachments/assets/27426fc2-583a-4a77-91f4-2b3c742829aa" />
 
+
 Search functionality allows the user to search for previously saved albums.
+
 
 <img width="891" height="731" alt="VinlydatabaseSearchFunction" src="https://github.com/user-attachments/assets/b98936e2-99d1-4a00-a12d-46d18e6d9265" />
 
@@ -78,7 +81,7 @@ This project is licensed under the Apache License 2.0 – see the [LICENSE](LICE
 
 TO DO
 
-* File handling
+* File handling. 
   
 * Search functionality
   
