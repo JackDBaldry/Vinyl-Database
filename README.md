@@ -81,9 +81,9 @@ This project is licensed under the Apache License 2.0 – see the [LICENSE](LICE
 
 TO DO
 
-* File handling. 
+* File handling. I learnt about certain areas of CRUD (Create, Read, Update and Delete) as I was creating the program which meant I had to keep learning and adapting the program as I made it.
   
-* Search functionality
+* Search functionality. I learnt about different search techniques and then selected the most appropriate one, which was a linear search (this checks each line one at a time). Since again I was still learning about the different techniques at the time so figuring out which was the best one for this particular program, it was a challenge.
   
 * First drafts done under exams conditions
 
