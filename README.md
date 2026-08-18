@@ -73,14 +73,15 @@ To run all automated ending tests: python -m unittest code/VinylDatabase_Testing
 [Screenshots (raw images)](images)
 
 
-## License
-
-This project is licensed under the Apache License 2.0 – see the [LICENSE](LICENSE) file for details.
-
 ## Challenges
 
 File handling. I learnt about certain areas of CRUD (Create, Read, Update and Delete) as I was creating the program which meant I had to keep learning and adapting the program as I made it.
   
 Search functionality. I learnt about different search techniques and then selected the most appropriate one, which was a linear search (this checks each line one at a time). Since again I was still learning about the different techniques at the time so figuring out which was the best one for this particular program, it was a challenge.
   
-First drafts were done under exams conditions and the it was my first large solo coding project, which gave me the opportunity to see and entire project through from start to finish, which was an interesting challenge. This was also difficult as I had to greatly improve my time management skills. However in the future, i would prioritse time allocation and apply the new skills that I have learned. 
+First drafts were done under exams conditions and the it was my first large solo coding project, which gave me the opportunity to see and entire project through from start to finish, which was an interesting challenge. This was also difficult as I had to greatly improve my time management skills. However in the future, i would prioritise time allocation and apply the new skills that I have learned. 
+
+
+## License
+
+This project is licensed under the Apache License 2.0 – see the [LICENSE](LICENSE) file for details.
