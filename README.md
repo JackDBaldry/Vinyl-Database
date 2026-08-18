@@ -58,7 +58,7 @@ Download the file and open with Jupyter Notebook.
 
 **Tests**
 
-To run all automated ending tests: python -m unittest code/VinylDatabase_TestingSuite.py
+To run all automated tests: python -m unittest code/VinylDatabase_TestingSuite.py
 
 ## Documentation
 
