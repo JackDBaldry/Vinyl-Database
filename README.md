@@ -16,7 +16,7 @@ A menu to allow the user to select a function and interact with the database.
 <img width="1950" height="661" alt="VinyldatabaseMenu" src="https://github.com/user-attachments/assets/4c9a20c2-1d0e-44ab-a209-d314252912be" />
 
 
-Looping validation to make the sure the database can't break if the user mis-inputs for example a letter instead of a number.
+Looping validation to make sure the database can't break if the user mis-inputs for example a letter instead of a number.
 
 
 <img width="911" height="648" alt="VinyldatabaseLoopingValidation" src="https://github.com/user-attachments/assets/483435cb-8ef5-444d-932b-6af9c966afad" />
